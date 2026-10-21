@@ -8,9 +8,6 @@ I’m a developer at Queen's University focused on AI and web systems. I like bu
 
 ---
 
-### Current Focus
-
-I’m a co-founder at StirlingTech. Right now, I’m working on EuphorAI, which uses RAG pipelines and multi-agent validation to convert complex financial filings into daily audio briefings. My goal is to make dense information more accessible through fast, reliable AI systems.
 
 ### Technical Toolkit
 
